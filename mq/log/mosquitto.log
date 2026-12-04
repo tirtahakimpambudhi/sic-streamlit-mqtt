@@ -1,0 +1,273 @@
+1796388112: mosquitto version 2.1.4 starting
+1796388112: Config loaded from /mosquitto/config/mosquitto.conf.
+1796388112: Bridge support available.
+1796388112: Persistence support available.
+1796388112: TLS support available.
+1796388112: TLS-PSK support available.
+1796388112: Websockets support available.
+1796388112: Warning: File /mosquitto/config/passwd has world readable permissions. Future versions will refuse to load this file.
+To fix this, use `chmod 0700 /mosquitto/config/passwd`.
+
+1796388112: Warning: File /mosquitto/config/passwd owner is not mosquitto. Future versions will refuse to load this file.To fix this, use `chown mosquitto /mosquitto/config/passwd`.
+
+1796388112: Warning: File /mosquitto/config/passwd group is not mosquitto. Future versions will refuse to load this file.
+
+1796388112: Plugin builtin-security has registered to receive 'basic-auth' events.
+1796388112: Opening ipv4 listen socket on port 1883.
+1796388112: Opening ipv6 listen socket on port 1883.
+1796388112: Opening ipv4 listen socket on port 9001.
+1796388112: Opening ipv6 listen socket on port 9001.
+1796388112: mosquitto version 2.1.4 running
+1796388156: New connection from 172.21.0.1:59876 on port 9001.
+1796388156: New client connected from 172.21.0.1:59876 as mqttx_dabec842 (p5, c1, k60, u'sicuser').
+1796388156: No will message specified.
+1796388156: Sending CONNACK to mqttx_dabec842 (0, 0)
+1796388156: Received SUBSCRIBE from mqttx_dabec842
+1796388156: 	iot/a4ca5bbb-f98c-4add-af1e-a498c9868dcc/telemetry (QoS 0)
+1796388156: mqttx_dabec842 0 iot/a4ca5bbb-f98c-4add-af1e-a498c9868dcc/telemetry
+1796388156: Sending SUBACK to mqttx_dabec842
+1796388156: Received SUBSCRIBE from mqttx_dabec842
+1796388156: 	iot/a4ca5bbb-f98c-4add-af1e-a498c9868dcc/alert (QoS 0)
+1796388156: mqttx_dabec842 0 iot/a4ca5bbb-f98c-4add-af1e-a498c9868dcc/alert
+1796388156: Sending SUBACK to mqttx_dabec842
+1796388156: Received SUBSCRIBE from mqttx_dabec842
+1796388156: 	iot/a4ca5bbb-f98c-4add-af1e-a498c9868dcc/config/status (QoS 0)
+1796388156: mqttx_dabec842 0 iot/a4ca5bbb-f98c-4add-af1e-a498c9868dcc/config/status
+1796388156: Sending SUBACK to mqttx_dabec842
+1796388218: Received PINGREQ from mqttx_dabec842
+1796388218: Sending PINGRESP to mqttx_dabec842
+1796388278: Received PINGREQ from mqttx_dabec842
+1796388278: Sending PINGRESP to mqttx_dabec842
+1796388339: Received PINGREQ from mqttx_dabec842
+1796388339: Sending PINGRESP to mqttx_dabec842
+1796388399: Received PINGREQ from mqttx_dabec842
+1796388399: Sending PINGRESP to mqttx_dabec842
+1796388458: Received PINGREQ from mqttx_dabec842
+1796388458: Sending PINGRESP to mqttx_dabec842
+1796388520: Received PINGREQ from mqttx_dabec842
+1796388520: Sending PINGRESP to mqttx_dabec842
+1796388580: Received PINGREQ from mqttx_dabec842
+1796388580: Sending PINGRESP to mqttx_dabec842
+1796388640: Received PINGREQ from mqttx_dabec842
+1796388640: Sending PINGRESP to mqttx_dabec842
+1796388700: Received PINGREQ from mqttx_dabec842
+1796388700: Sending PINGRESP to mqttx_dabec842
+1796388760: Received PINGREQ from mqttx_dabec842
+1796388760: Sending PINGRESP to mqttx_dabec842
+1796388820: Received PINGREQ from mqttx_dabec842
+1796388820: Sending PINGRESP to mqttx_dabec842
+1796388881: Received PINGREQ from mqttx_dabec842
+1796388881: Sending PINGRESP to mqttx_dabec842
+1796388941: Received PINGREQ from mqttx_dabec842
+1796388941: Sending PINGRESP to mqttx_dabec842
+1796389001: Received PINGREQ from mqttx_dabec842
+1796389001: Sending PINGRESP to mqttx_dabec842
+1796389061: Received PINGREQ from mqttx_dabec842
+1796389061: Sending PINGRESP to mqttx_dabec842
+1796389121: Received PINGREQ from mqttx_dabec842
+1796389121: Sending PINGRESP to mqttx_dabec842
+1796389181: Received PINGREQ from mqttx_dabec842
+1796389181: Sending PINGRESP to mqttx_dabec842
+1796389241: Received PINGREQ from mqttx_dabec842
+1796389241: Sending PINGRESP to mqttx_dabec842
+1796389301: Received PINGREQ from mqttx_dabec842
+1796389301: Sending PINGRESP to mqttx_dabec842
+1796389361: Received PINGREQ from mqttx_dabec842
+1796389361: Sending PINGRESP to mqttx_dabec842
+1796389421: Received PINGREQ from mqttx_dabec842
+1796389421: Sending PINGRESP to mqttx_dabec842
+1796389481: Received PINGREQ from mqttx_dabec842
+1796389481: Sending PINGRESP to mqttx_dabec842
+1796389515: New connection from 172.21.0.1:43436 on port 9001.
+1796389515: Client mqttx_dabec842 [172.21.0.1:59876] disconnected: session taken over.
+1796389515: New client connected from 172.21.0.1:43436 as mqttx_dabec842 (p5, c1, k60, u'sicuser').
+1796389515: No will message specified.
+1796389515: Sending CONNACK to mqttx_dabec842 (0, 0)
+1796389515: Received SUBSCRIBE from mqttx_dabec842
+1796389515: 	iot/a4ca5bbb-f98c-4add-af1e-a498c9868dcc/telemetry (QoS 0)
+1796389515: mqttx_dabec842 0 iot/a4ca5bbb-f98c-4add-af1e-a498c9868dcc/telemetry
+1796389515: Sending SUBACK to mqttx_dabec842
+1796389515: Received SUBSCRIBE from mqttx_dabec842
+1796389515: 	iot/a4ca5bbb-f98c-4add-af1e-a498c9868dcc/alert (QoS 0)
+1796389515: mqttx_dabec842 0 iot/a4ca5bbb-f98c-4add-af1e-a498c9868dcc/alert
+1796389515: Sending SUBACK to mqttx_dabec842
+1796389515: Received SUBSCRIBE from mqttx_dabec842
+1796389515: 	iot/a4ca5bbb-f98c-4add-af1e-a498c9868dcc/config/status (QoS 0)
+1796389515: mqttx_dabec842 0 iot/a4ca5bbb-f98c-4add-af1e-a498c9868dcc/config/status
+1796389515: Sending SUBACK to mqttx_dabec842
+1796389521: Received DISCONNECT from mqttx_dabec842
+1796389521: Client mqttx_dabec842 [172.21.0.1:43436] disconnected.
+1796389961: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1796390069: New connection from 172.21.0.1:58006 on port 1883.
+1796390069: Protocol error from 172.21.0.1:58006: First packet not CONNECT (47).
+1796390069: Client 172.21.0.1 [172.21.0.1:58006] disconnected: protocol error.
+1796390071: New connection from 172.21.0.1:58022 on port 1883.
+1796390071: Protocol error from 172.21.0.1:58022: First packet not CONNECT (47).
+1796390071: Client 172.21.0.1 [172.21.0.1:58022] disconnected: protocol error.
+1796390072: New connection from 172.21.0.1:58036 on port 1883.
+1796390072: Protocol error from 172.21.0.1:58036: First packet not CONNECT (47).
+1796390072: Client 172.21.0.1 [172.21.0.1:58036] disconnected: protocol error.
+1796390073: New connection from 172.21.0.1:58052 on port 1883.
+1796390073: Protocol error from 172.21.0.1:58052: First packet not CONNECT (47).
+1796390073: Client 172.21.0.1 [172.21.0.1:58052] disconnected: protocol error.
+1796390075: New connection from 172.21.0.1:58064 on port 1883.
+1796390075: Protocol error from 172.21.0.1:58064: First packet not CONNECT (47).
+1796390075: Client 172.21.0.1 [172.21.0.1:58064] disconnected: protocol error.
+1796390076: New connection from 172.21.0.1:58076 on port 1883.
+1796390076: Protocol error from 172.21.0.1:58076: First packet not CONNECT (47).
+1796390076: Client 172.21.0.1 [172.21.0.1:58076] disconnected: protocol error.
+1796390078: New connection from 172.21.0.1:41716 on port 1883.
+1796390078: Protocol error from 172.21.0.1:41716: First packet not CONNECT (47).
+1796390078: Client 172.21.0.1 [172.21.0.1:41716] disconnected: protocol error.
+1796390080: New connection from 172.21.0.1:41722 on port 1883.
+1796390080: Protocol error from 172.21.0.1:41722: First packet not CONNECT (47).
+1796390080: Client 172.21.0.1 [172.21.0.1:41722] disconnected: protocol error.
+1796390085: New connection from 172.21.0.1:41730 on port 1883.
+1796390085: Protocol error from 172.21.0.1:41730: First packet not CONNECT (47).
+1796390085: Client 172.21.0.1 [172.21.0.1:41730] disconnected: protocol error.
+1796390090: New connection from 172.21.0.1:36760 on port 1883.
+1796390090: Protocol error from 172.21.0.1:36760: First packet not CONNECT (47).
+1796390090: Client 172.21.0.1 [172.21.0.1:36760] disconnected: protocol error.
+1796390090: New connection from 172.21.0.1:39958 on port 9001.
+1796390090: New client connected from 172.21.0.1:39958 as mqttx_a836143d (p5, c1, k60, u'sicuser').
+1796390090: No will message specified.
+1796390090: Sending CONNACK to mqttx_a836143d (0, 0)
+1796390097: New connection from 172.21.0.1:36766 on port 1883.
+1796390097: Protocol error from 172.21.0.1:36766: First packet not CONNECT (47).
+1796390097: Client 172.21.0.1 [172.21.0.1:36766] disconnected: protocol error.
+1796390109: New connection from 172.21.0.1:35940 on port 1883.
+1796390109: Protocol error from 172.21.0.1:35940: First packet not CONNECT (47).
+1796390109: Client 172.21.0.1 [172.21.0.1:35940] disconnected: protocol error.
+1796390122: Client mqttx_a836143d [172.21.0.1:39958] disconnected: connection closed by client.
+1796390128: New connection from 172.21.0.1:38818 on port 1883.
+1796390128: Protocol error from 172.21.0.1:38818: First packet not CONNECT (47).
+1796390128: Client 172.21.0.1 [172.21.0.1:38818] disconnected: protocol error.
+1796390155: New connection from 172.21.0.1:55266 on port 1883.
+1796390155: Protocol error from 172.21.0.1:55266: First packet not CONNECT (47).
+1796390155: Client 172.21.0.1 [172.21.0.1:55266] disconnected: protocol error.
+1796390195: New connection from 172.21.0.1:37998 on port 1883.
+1796390195: Protocol error from 172.21.0.1:37998: First packet not CONNECT (47).
+1796390195: Client 172.21.0.1 [172.21.0.1:37998] disconnected: protocol error.
+1796390255: New connection from 172.21.0.1:34332 on port 1883.
+1796390255: Protocol error from 172.21.0.1:34332: First packet not CONNECT (47).
+1796390255: Client 172.21.0.1 [172.21.0.1:34332] disconnected: protocol error.
+1796390315: New connection from 172.21.0.1:46978 on port 1883.
+1796390315: Protocol error from 172.21.0.1:46978: First packet not CONNECT (47).
+1796390315: Client 172.21.0.1 [172.21.0.1:46978] disconnected: protocol error.
+1796390375: New connection from 172.21.0.1:50334 on port 1883.
+1796390375: Protocol error from 172.21.0.1:50334: First packet not CONNECT (47).
+1796390375: Client 172.21.0.1 [172.21.0.1:50334] disconnected: protocol error.
+1796390399: New connection from ::1:60214 on port 1883.
+1796390399: New client connected from ::1:60214 as auto-FD7AF2D3-D453-D5D0-4D18-32F551C8A016 (p4, c1, k60, u'sicuser').
+1796390399: No will message specified.
+1796390399: Sending CONNACK to auto-FD7AF2D3-D453-D5D0-4D18-32F551C8A016 (0, 0)
+1796390399: Received SUBSCRIBE from auto-FD7AF2D3-D453-D5D0-4D18-32F551C8A016
+1796390399: 	parkir/# (QoS 0)
+1796390399: auto-FD7AF2D3-D453-D5D0-4D18-32F551C8A016 0 parkir/#
+1796390399: Sending SUBACK to auto-FD7AF2D3-D453-D5D0-4D18-32F551C8A016
+1796390435: New connection from 172.21.0.1:36984 on port 1883.
+1796390435: Protocol error from 172.21.0.1:36984: First packet not CONNECT (47).
+1796390435: Client 172.21.0.1 [172.21.0.1:36984] disconnected: protocol error.
+1796390461: Received PINGREQ from auto-FD7AF2D3-D453-D5D0-4D18-32F551C8A016
+1796390461: Sending PINGRESP to auto-FD7AF2D3-D453-D5D0-4D18-32F551C8A016
+1796390495: New connection from 172.21.0.1:37580 on port 1883.
+1796390495: Protocol error from 172.21.0.1:37580: First packet not CONNECT (47).
+1796390495: Client 172.21.0.1 [172.21.0.1:37580] disconnected: protocol error.
+1796390495: New connection from 172.21.0.1:58748 on port 9001.
+1796390515: Client 172.21.0.1 [172.21.0.1:58748] disconnected: connection closed by client.
+1796390522: Received PINGREQ from auto-FD7AF2D3-D453-D5D0-4D18-32F551C8A016
+1796390522: Sending PINGRESP to auto-FD7AF2D3-D453-D5D0-4D18-32F551C8A016
+1796390555: New connection from 172.21.0.1:40100 on port 1883.
+1796390555: Protocol error from 172.21.0.1:40100: First packet not CONNECT (47).
+1796390555: Client 172.21.0.1 [172.21.0.1:40100] disconnected: protocol error.
+1796390584: Received PINGREQ from auto-FD7AF2D3-D453-D5D0-4D18-32F551C8A016
+1796390584: Sending PINGRESP to auto-FD7AF2D3-D453-D5D0-4D18-32F551C8A016
+1796390615: New connection from 172.21.0.1:43652 on port 1883.
+1796390615: Protocol error from 172.21.0.1:43652: First packet not CONNECT (47).
+1796390615: Client 172.21.0.1 [172.21.0.1:43652] disconnected: protocol error.
+1796390646: Received PINGREQ from auto-FD7AF2D3-D453-D5D0-4D18-32F551C8A016
+1796390646: Sending PINGRESP to auto-FD7AF2D3-D453-D5D0-4D18-32F551C8A016
+1796390676: New connection from 172.21.0.1:56820 on port 1883.
+1796390676: Protocol error from 172.21.0.1:56820: First packet not CONNECT (47).
+1796390676: Client 172.21.0.1 [172.21.0.1:56820] disconnected: protocol error.
+1796390708: Received PINGREQ from auto-FD7AF2D3-D453-D5D0-4D18-32F551C8A016
+1796390708: Sending PINGRESP to auto-FD7AF2D3-D453-D5D0-4D18-32F551C8A016
+1796390736: New connection from 172.21.0.1:35126 on port 1883.
+1796390736: Protocol error from 172.21.0.1:35126: First packet not CONNECT (47).
+1796390736: Client 172.21.0.1 [172.21.0.1:35126] disconnected: protocol error.
+1796390770: Received PINGREQ from auto-FD7AF2D3-D453-D5D0-4D18-32F551C8A016
+1796390770: Sending PINGRESP to auto-FD7AF2D3-D453-D5D0-4D18-32F551C8A016
+1796390796: New connection from 172.21.0.1:51502 on port 1883.
+1796390796: Protocol error from 172.21.0.1:51502: First packet not CONNECT (47).
+1796390796: Client 172.21.0.1 [172.21.0.1:51502] disconnected: protocol error.
+1796390832: Received PINGREQ from auto-FD7AF2D3-D453-D5D0-4D18-32F551C8A016
+1796390832: Sending PINGRESP to auto-FD7AF2D3-D453-D5D0-4D18-32F551C8A016
+1796390855: New connection from 172.21.0.1:57410 on port 1883.
+1796390855: Protocol error from 172.21.0.1:57410: First packet not CONNECT (47).
+1796390855: Client 172.21.0.1 [172.21.0.1:57410] disconnected: protocol error.
+1796390894: Received PINGREQ from auto-FD7AF2D3-D453-D5D0-4D18-32F551C8A016
+1796390894: Sending PINGRESP to auto-FD7AF2D3-D453-D5D0-4D18-32F551C8A016
+1796390915: New connection from 172.21.0.1:52244 on port 1883.
+1796390915: Protocol error from 172.21.0.1:52244: First packet not CONNECT (47).
+1796390915: Client 172.21.0.1 [172.21.0.1:52244] disconnected: protocol error.
+1796390956: Received PINGREQ from auto-FD7AF2D3-D453-D5D0-4D18-32F551C8A016
+1796390956: Sending PINGRESP to auto-FD7AF2D3-D453-D5D0-4D18-32F551C8A016
+1796390975: New connection from 172.21.0.1:55320 on port 1883.
+1796390975: Protocol error from 172.21.0.1:55320: First packet not CONNECT (47).
+1796390975: Client 172.21.0.1 [172.21.0.1:55320] disconnected: protocol error.
+1796391018: Received PINGREQ from auto-FD7AF2D3-D453-D5D0-4D18-32F551C8A016
+1796391018: Sending PINGRESP to auto-FD7AF2D3-D453-D5D0-4D18-32F551C8A016
+1796391035: New connection from 172.21.0.1:46214 on port 1883.
+1796391035: Protocol error from 172.21.0.1:46214: First packet not CONNECT (47).
+1796391035: Client 172.21.0.1 [172.21.0.1:46214] disconnected: protocol error.
+1796391079: Received PINGREQ from auto-FD7AF2D3-D453-D5D0-4D18-32F551C8A016
+1796391079: Sending PINGRESP to auto-FD7AF2D3-D453-D5D0-4D18-32F551C8A016
+1796391140: Received PINGREQ from auto-FD7AF2D3-D453-D5D0-4D18-32F551C8A016
+1796391140: Sending PINGRESP to auto-FD7AF2D3-D453-D5D0-4D18-32F551C8A016
+1796391202: Received PINGREQ from auto-FD7AF2D3-D453-D5D0-4D18-32F551C8A016
+1796391202: Sending PINGRESP to auto-FD7AF2D3-D453-D5D0-4D18-32F551C8A016
+1796391264: Received PINGREQ from auto-FD7AF2D3-D453-D5D0-4D18-32F551C8A016
+1796391264: Sending PINGRESP to auto-FD7AF2D3-D453-D5D0-4D18-32F551C8A016
+1796391325: Received PINGREQ from auto-FD7AF2D3-D453-D5D0-4D18-32F551C8A016
+1796391325: Sending PINGRESP to auto-FD7AF2D3-D453-D5D0-4D18-32F551C8A016
+1796391387: Received PINGREQ from auto-FD7AF2D3-D453-D5D0-4D18-32F551C8A016
+1796391387: Sending PINGRESP to auto-FD7AF2D3-D453-D5D0-4D18-32F551C8A016
+1796391449: Received PINGREQ from auto-FD7AF2D3-D453-D5D0-4D18-32F551C8A016
+1796391449: Sending PINGRESP to auto-FD7AF2D3-D453-D5D0-4D18-32F551C8A016
+1796391511: Received PINGREQ from auto-FD7AF2D3-D453-D5D0-4D18-32F551C8A016
+1796391511: Sending PINGRESP to auto-FD7AF2D3-D453-D5D0-4D18-32F551C8A016
+1796391573: Received PINGREQ from auto-FD7AF2D3-D453-D5D0-4D18-32F551C8A016
+1796391573: Sending PINGRESP to auto-FD7AF2D3-D453-D5D0-4D18-32F551C8A016
+1796391635: Received PINGREQ from auto-FD7AF2D3-D453-D5D0-4D18-32F551C8A016
+1796391635: Sending PINGRESP to auto-FD7AF2D3-D453-D5D0-4D18-32F551C8A016
+1796391697: Received PINGREQ from auto-FD7AF2D3-D453-D5D0-4D18-32F551C8A016
+1796391697: Sending PINGRESP to auto-FD7AF2D3-D453-D5D0-4D18-32F551C8A016
+1796391759: Received PINGREQ from auto-FD7AF2D3-D453-D5D0-4D18-32F551C8A016
+1796391759: Sending PINGRESP to auto-FD7AF2D3-D453-D5D0-4D18-32F551C8A016
+1796391810: Received DISCONNECT from auto-FD7AF2D3-D453-D5D0-4D18-32F551C8A016
+1796391810: Client auto-FD7AF2D3-D453-D5D0-4D18-32F551C8A016 [::1:60214] disconnected.
+1796391817: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1796392176: New connection from 172.21.0.1:53986 on port 1883.
+1796392176: New client connected from 172.21.0.1:53986 as slop-analysis-f72dbb09 (p4, c1, k30, u'sicuser').
+1796392176: No will message specified.
+1796392176: Sending CONNACK to slop-analysis-f72dbb09 (0, 0)
+1796392176: Received SUBSCRIBE from slop-analysis-f72dbb09
+1796392176: 	iot/+/telemetry (QoS 1)
+1796392176: slop-analysis-f72dbb09 1 iot/+/telemetry
+1796392176: Sending SUBACK to slop-analysis-f72dbb09
+1796392176: Received SUBSCRIBE from slop-analysis-f72dbb09
+1796392176: 	iot/+/alert (QoS 1)
+1796392176: slop-analysis-f72dbb09 1 iot/+/alert
+1796392176: Sending SUBACK to slop-analysis-f72dbb09
+1796392176: Received SUBSCRIBE from slop-analysis-f72dbb09
+1796392176: 	iot/+/config/status (QoS 1)
+1796392176: slop-analysis-f72dbb09 1 iot/+/config/status
+1796392176: Sending SUBACK to slop-analysis-f72dbb09
+1796392207: Received PINGREQ from slop-analysis-f72dbb09
+1796392207: Sending PINGRESP to slop-analysis-f72dbb09
+1796392237: Received PINGREQ from slop-analysis-f72dbb09
+1796392237: Sending PINGRESP to slop-analysis-f72dbb09
+1796392262: Client slop-analysis-f72dbb09 [172.21.0.1:53986] disconnected: connection closed by client.
+1796393669: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1796395500: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1796397317: Saving in-memory database to /mosquitto/data//mosquitto.db.

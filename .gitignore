@@ -1,0 +1,5 @@
+.env
+devices.json
+data/*.sqlite3*
+__pycache__/
+**venv**
